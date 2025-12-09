@@ -1,0 +1,132 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "how use scripts",
+   LoadingTitle = "loading",
+   LoadingSubtitle = "miguel",
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil, 
+      FileName = "how_use_scripts"
+   }
+})
+
+local Tab1 = Window:CreateTab("how use melon scripts english")
+local Tab2 = Window:CreateTab("como usa scripts de melon portugues") 
+local Tab3 = Window:CreateTab("Are Executors Safe?")
+local Tab4 = Window:CreateTab("e seguro?")
+local Tab5 = Window:CreateTab("Executor Recommendations")
+
+-- Tab 1: English - How use melon scripts
+Tab1:CreateButton({
+   Name = "To execute scripts you need an executor",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Link Copied!", Content = "Delta Executor link copied to clipboard", Duration = 3})
+   end,
+})
+
+Tab1:CreateParagraph({
+   Title = "How to Use",
+   Content = "Get any executor (that supports permandeath) and get the script from my channel or Melon's. Once you get it, equip the right hats and execute it."
+})
+
+Tab1:CreateButton({
+   Name = "My hats are invisible",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Link Copied!", Content = "Delta Executor link copied to clipboard", Duration = 3})
+   end,
+})
+
+Tab1:CreateParagraph({
+   Title = "Hats Invisible Fix",
+   Content = "This is normally normal. This can be caused by your executor or you not putting the hats correctly. If you put everything right the script will work normally. My recommendation is Delta executor."
+})
+
+-- Tab 2: Português - Como usa scripts de melon
+Tab2:CreateButton({
+   Name = "Para executar scripts você precisa de um executor",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Link Copiado!", Content = "Link do Delta Executor copiado", Duration = 3})
+   end,
+})
+
+Tab2:CreateParagraph({
+   Title = "Como Usar",
+   Content = "Pegue algum executor (que suporte permandeath) e pegue o script no meu canal ou o do melon. Ao pega equipe os chapeis certos e executeo."
+})
+
+Tab2:CreateButton({
+   Name = "Meus chapeis estao invisiveis",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Link Copiado!", Content = "Link do Delta Executor copiado", Duration = 3})
+   end,
+})
+
+Tab2:CreateParagraph({
+   Title = "Correção Chapeis Invisíveis",
+   Content = "Isso normalmente e normal, isso pode ser a causa do seu executor ou de voce nao ter colocado os chapeis corretamente. Se voce ter colocado tudo certo o script ira funcionar nomalmente. Minha recomendaçao e o delta executor."
+})
+
+-- Tab 3: English - Are Executors Safe?
+Tab3:CreateButton({
+   Name = "Are Executors Safe?",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Link Copied!", Content = "Delta Executor link copied to clipboard", Duration = 3})
+   end,
+})
+
+Tab3:CreateParagraph({
+   Title = "Executor Safety Info",
+   Content = "Depending on your executor your ban chance can be from 0 to 100%. Don't use Krnl it's down, use Delta it's the only one working and supports permandeath. If your executor doesn't support permandeath you won't have problems, normally it's just a recommendation."
+})
+
+-- Tab 4: Português - e seguro?
+Tab4:CreateButton({
+   Name = "Executores sao seguros?",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Link Copiado!", Content = "Link do Delta Executor copiado", Duration = 3})
+   end,
+})
+
+Tab4:CreateParagraph({
+   Title = "Info de Segurança Executor",
+   Content = "Dependendo do seu executor sua chance de ban pode ser de 0 a 100%, nao use o krnl ele esta down, use o delta ele e o unico que esta funcionando e suporta permandeath, se o seu executor nao suporta permandeath nao tera problemas, normalmente e so uma recomendaçao."
+})
+
+-- Tab 5: Recomendações de Executores
+Tab5:CreateButton({
+   Name = "Delta 🟢",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Delta Link Copied!", Content = "Official Delta site copied to clipboard", Duration = 3})
+   end,
+})
+
+Tab5:CreateButton({
+   Name = "Arceus X 🟡",
+   Callback = function()
+      setclipboard("https://arceusx.com")
+      Rayfield:Notify({Title = "Arceus X Link Copied!", Content = "Official Arceus X site copied to clipboard", Duration = 3})
+   end,
+})
+
+Tab5:CreateButton({
+   Name = "Krnl 🔴",
+   Callback = function()
+      setclipboard("https://krnl.place")
+      Rayfield:Notify({Title = "Krnl Link Copied!", Content = "Official Krnl site copied to clipboard", Duration = 3})
+   end,
+})
+
+Rayfield:Notify({
+   Title = "How Use Scripts Loaded!",
+   Content = "Delta atualizado para deltaexploits.gg por miguel",
+   Duration = 5,
+   Image = 4483362458
+})
